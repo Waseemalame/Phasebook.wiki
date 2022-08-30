@@ -27,3 +27,6 @@
 
 # Messaging
 * Logged in users can message one another
+
+# Stories
+* Logged in users can post stories that will remain on their page for 24 hours
