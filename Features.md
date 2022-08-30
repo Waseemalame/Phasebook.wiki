@@ -6,6 +6,9 @@
 # Comments
 * Logged in users can read, create, edit, and delete comments
 
+# Feed
+* Upon login, users will be redirected the feed page to view all their friends posts
+
 # Friends
 * Logged in users can send/accept friend requests
 
