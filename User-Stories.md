@@ -118,5 +118,5 @@
 ## Likes
 * As a logged-in user, I would like to add or remove a like on comments and/or comments
 
-## Likes
+## Stories
 * As a logged-in user, I would like to post stories on my page that will remain viewable for 24 hours
