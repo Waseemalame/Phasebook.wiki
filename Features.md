@@ -1,4 +1,5 @@
 # User Authentication
+* Users can login, logout, and signup for a new account
 
 # Posts
 * Logged in users can read, create, edit, and delete posts
