@@ -110,6 +110,7 @@
 ## Friends
 * As a logged-in user, I would like to view and edit my friend requests
   * So that I can choose which users I would like to add to my friends list
+* As a logged-in user, I would like to remove friends from my friends list
 
 ## Profile
 * As a logged-in user, I would like to view and edit my profile page
